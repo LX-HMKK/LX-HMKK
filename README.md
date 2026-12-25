@@ -21,13 +21,6 @@
 
 ---
 
-### 🧭 关于我
-
-- 🎓 就读于 **Changzhou University**，关注计算机视觉与机器人系统落地
-- 🔭 正在折腾：**视觉感知 / 自瞄与机械臂 / SLAM 与导航 / 智能车与电赛**
-- 🛠️ 日常组合：**Python · C++ · OpenCV · PyTorch · ROS 2 · Jetson**
-- 📫 联系我：**[lx_hmkk@qq.com](mailto:lx_hmkk@qq.com)** 或 GitHub Issues
-
 ### 🧰 技术栈
 
 **语言 Languages**
