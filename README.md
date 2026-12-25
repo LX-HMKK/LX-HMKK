@@ -54,23 +54,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![NVIDIA Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-### 🚀 精选项目
-
-<table align="center">
-  <tr>
-    <td width="50%"><a href="https://github.com/LX-HMKK/MonocularRangefinder-NUEDC2025"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=MonocularRangefinder-NUEDC2025&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=MonocularRangefinder-NUEDC2025&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="MonocularRangefinder-NUEDC2025" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/LX-HMKK/AutonomousCruise_Ground"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=AutonomousCruise_Ground&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=AutonomousCruise_Ground&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="AutonomousCruise_Ground" /></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/LX-HMKK/SmartCar_V2026"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=SmartCar_V2026&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=SmartCar_V2026&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="SmartCar_V2026" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/LX-HMKK/RoboArm-Vision"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=RoboArm-Vision&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=RoboArm-Vision&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="RoboArm-Vision" /></picture></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/LX-HMKK/Multi_Terminal_Vision"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=Multi_Terminal_Vision&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=LX-HMKK&repo=Multi_Terminal_Vision&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="Multi_Terminal_Vision" /></picture></a></td>
-    <td width="50%"><a href="https://github.com/CCZU-Climber/Climber_Vision_26"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=CCZU-Climber&repo=Climber_Vision_26&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A970FF&icon_color=A970FF" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=CCZU-Climber&repo=Climber_Vision_26&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=7C3AED" width="100%" alt="Climber_Vision_26" /></picture></a></td>
-  </tr>
-</table>
-
 ### 📊 GitHub 数据
 
 <div align="center">
